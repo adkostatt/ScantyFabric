@@ -42,7 +42,7 @@ void process(char *url) {
   std::memcpy(requestData, uri, uriSize);
   int result = client.Write(request, uriSize + 4);
   if (result <= 0) {
-    std::println("\nunable to write", url);
+    std::println("\nunable to write");
     return;
   }
   client.Shutdown(SHUT_WR);
