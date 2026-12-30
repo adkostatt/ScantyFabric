@@ -5,10 +5,13 @@ project("ScantyFabric")
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
+find_package(Socket REQUIRED)
+find_package(SmallBeer REQUIRED)
+
 add_subdirectory(src)
 add_subdirectory(app)
 
-option(SCANTYFABRIC_ENABLE_TESTS ON) 
+option(SCANTYFABRIC_ENABLE_TESTS ON)
 if(SCANTYFABRIC_ENABLE_TESTS)
   enable_testing()
   add_subdirectory(tests)

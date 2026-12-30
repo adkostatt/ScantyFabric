@@ -3,5 +3,5 @@ file(GLOB_RECURSE AppSource CONFIGURE_DEPENDS
     *.c
 )
 
-add_executable(ScantyFabric ${AppSource})
-target_link_libraries(ScantyFabric PRIVATE ScantyFabric)
+add_executable(ScantyFabricBrowser ${AppSource})
+target_link_libraries(ScantyFabricBrowser PRIVATE ScantyFabric adkostatt::Socket)
