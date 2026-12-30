@@ -1,4 +1,4 @@
-#include "adkostatt/ScantyFabric.hpp"
+#include <adkostatt/ScantyFabric.hpp>
 #include <adkostatt/Tcp.hpp>
 #include <cstdio>
 #include <cstdlib>
